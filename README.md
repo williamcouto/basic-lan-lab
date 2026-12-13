@@ -9,3 +9,16 @@ Um pequeno escritório conta com cinco computadores que precisam estar conectado
 ### Tecnologias utilizadas
 - Cisco Packet Tracer
 - IPv4
+
+## Topologia da Rede
+Para atender a necessidade em conectar os computadpres entre si, será implementada uma rede com topologia em estrela, na qual todos os disoistivos da rede serão interligados por um switch central.
+
+### Equipamentos utilizados
+- Cinco computadores (PCs)
+- Switch Cisco 2960
+- Cabos Ethernet
+
+### Descrição da topologia
+A rede implementada adota uma topologia em estrela que possibilita que cada dispositivo conecte-se individualmente a um equipamento central, geralmente um hub, swicth ou roteador que direciona o tráfego de dados da rede.
+
+O switch identifica os dispositivos por meio do endereço MAC e registra em qual porta cada um está conectado. Dessa forma, encaminha o quadro (*frame*) apenas à porta do destinatário.

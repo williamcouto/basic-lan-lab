@@ -11,14 +11,20 @@ Um pequeno escritório conta com cinco computadores que precisam estar conectado
 - IPv4
 
 ## Topologia da Rede
-Para atender a necessidade em conectar os computadpres entre si, será implementada uma rede com topologia em estrela, na qual todos os disoistivos da rede serão interligados por um switch central.
+Para conectar os computadores entre si, foi adotada a topologia em estrela, na qual cada dispositivo se conecta individualmente a um equipamento central, nesse cenario, o switch será usado.
 
 ### Equipamentos utilizados
 - Cinco computadores (PCs)
 - Switch Cisco 2960
 - Cabos Ethernet
 
-### Descrição da topologia
-A rede implementada adota uma topologia em estrela que possibilita que cada dispositivo conecte-se individualmente a um equipamento central, geralmente um hub, swicth ou roteador que direciona o tráfego de dados da rede.
+### Funcionamento
+O switch identifica os dispositivos por meio do endereço MAC e registra em qual porta cada um está conectado. Dessa forma, encaminha o quadro (*frame*) apenas à porta do destinário. Em casos de destinos desconhecidos, o equipamento envia o quadro a todas as portas, exceto à porta de origem.
 
-O switch identifica os dispositivos por meio do endereço MAC e registra em qual porta cada um está conectado. Dessa forma, encaminha o quadro (*frame*) apenas à porta do destinatário.
+*Se houver interrupção no funcionamento do switch, toda a rede fica sem comunicação*
+
+### Por que foi escolhida?
+- Oferece melhor desempenho, pois cada computador tem uma conexão dedicada com o switch, reduzindo a colisão de quadros.
+- A centralização das conexões facilita a correção de falhas.
+- Problemas téncicos em um computador podem ser isolados e evitando interferencia entre os demais.
+- Escabilidade permite adicionar novos dispositivos na estrutura se houver portas disponiveis. 

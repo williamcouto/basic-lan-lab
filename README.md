@@ -29,4 +29,4 @@ O switch identifica os dispositivos por meio do endereço MAC e registra em qual
 - Problemas téncicos em um computador podem ser isolados e evitando interferencia entre os demais.
 - Escabilidade permite adicionar novos dispositivos na estrutura se houver portas disponiveis. 
 
-![](/home/william/Documentos/screenshots-lab-net/topology.png)
+![Topologia em estrela com cinco computadores e um switch Cisco](screenshots/topology.png)

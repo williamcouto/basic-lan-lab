@@ -1,9 +1,9 @@
 # Laboratório de Configuração de Rede Local (LAN)
 
 ## Objetivo
-O projeto em questão tem como objetivo construir e implementar uma rede local (LAN) composta por cinco computadores interligados por meio de um switch. Para isso, serão realizadas as configurações de endereços IP de cada dispositivo e a execução de testes de conectividade para garantir a comunição entre os computadores.
+O projeto em questão tem como objetivo construir e implementar uma rede local (LAN) composta por cinco computadores interligados por meio de um switch. Para isso, serão realizadas as configurações de endereços IP de cada dispositivo e a execução de testes de conectividade para garantir a comunicação entre os computadores.
 
-### Cenário
+## Cenário
 Um pequeno escritório conta com cinco computadores que precisam estar conectados à mesma rede local (LAN), para que possam trocar informações e se comunicar de maneira eficiente.
 
 ### Tecnologias utilizadas
@@ -18,15 +18,21 @@ Para conectar os computadores entre si, foi adotada a topologia em estrela, na q
 - Switch Cisco 2960
 - Cabos Ethernet
 
-### Funcionamento
-O switch identifica os dispositivos por meio do endereço MAC e registra em qual porta cada um está conectado. Dessa forma, encaminha o quadro (*frame*) apenas à porta do destinário. Em casos de destinos desconhecidos, o equipamento envia o quadro a todas as portas, exceto à porta de origem.
-
-*Se houver interrupção no funcionamento do switch, toda a rede fica sem comunicação*
-
-### Por que foi escolhida?
-- Oferece melhor desempenho, pois cada computador tem uma conexão dedicada com o switch, reduzindo a colisão de quadros.
-- A centralização das conexões facilita a correção de falhas.
-- Problemas téncicos em um computador podem ser isolados e evitando interferencia entre os demais.
-- Escabilidade permite adicionar novos dispositivos na estrutura se houver portas disponiveis. 
-
 ![Topologia em estrela com cinco computadores e um switch Cisco](screenshots/topology.png)
+
+### Funcionamento
+O switch identifica os dispositivos por meio do endereço MAC e registra em qual porta cada um está conectado. Dessa forma, encaminha o quadro (*frame*) apenas à porta do destinataário. Em casos de destinos desconhecidos, o equipamento envia o quadro a todas as portas, exceto à porta de origem.
+
+
+### Vantagens da topologia em estrela
+- **Desempenho**: cada computador na rede tem um enlace dedicado com o switch, o que reduz a disputa pelo meio de transmissão e suporta a comunicação simultânea. Isso acontece porque o tráfego é direcionado apenas para a porta de destino apropriada.
+- **Centralização**: o switch concentra todas as conexões, permitindo administrar e monitorar a rede em um único ponto.
+- **Resolução de problemas facilitada**: com a conexão individual dos dispositivos, é simples identificar onde está uma falha. Um computador ou cabo defeituoso pode ser isolado e corrigido sem afetar os demais, reduzindo a inatividade dos serviços.
+- **Escalabilidade**: novos dispositivos podem ser adicionados sem alterar a estrutura, bastando haver portas disponíveis.
+
+### Desvantagens da topologia em estrela
+- **Custo elevado**: a topologia exige mais cabeamento, pois cada um dos dispositivos da rede precisa de uma ligação individual com o switch.
+- **Ponto único de falha**: como todos os dispositivos dependem do switch central, se houver uma interrupção, a rede perderá a comunicação.
+- **Complexidade em redes maiores**: conforme a rede cresce, o gerenciamento de cabos e conexões se torna trabalhoso, aumentando a necessidade de manutenção.
+- **Gargalos**: como o tráfego da rede passa pelo switch, caso a largura da banda do switch for insuficiente para o volume de dados da rede, pode ocorrer uma queda de desempenho em picos.
+---

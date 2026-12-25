@@ -1,4 +1,5 @@
 # Laboratório de Configuração de Rede Local (LAN)
+![Status](https://img.shields.io/badge/Status-In_Progress-yellow)
 
 ## Objetivo
 Implementar uma rede local (LAN) composta por cinco computadores conectados por um switch, configurando endereços IP e executando testes de conectividade para garantir a comunicação entre os dispositivos.

@@ -1,5 +1,5 @@
 # Laboratório de Configuração de Rede Local (LAN)
-![Status](https://img.shields.io/badge/Status-In_Progress-yellow)
+![](https://img.shields.io/badge/Status-In_Progress-yellow)
 
 ## Objetivo
 Implementar uma rede local (LAN) composta por cinco computadores conectados por um switch, configurando endereços IP e executando testes de conectividade para garantir a comunicação entre os dispositivos.
@@ -37,3 +37,7 @@ O switch identifica os dispositivos por meio do endereço MAC e registra em qual
 - **Complexidade em redes maiores**: conforme a rede cresce, o gerenciamento de cabos e conexões se torna trabalhoso, aumentando a necessidade de manutenção.
 - **Gargalos**: como o tráfego da rede passa pelo switch, caso a largura da banda do switch for insuficiente para o volume de dados da rede, pode ocorrer uma queda de desempenho em picos.
 ---
+## Endereçamento IPv4
+A rede utilizada foi a **192.168.1.0/24**, uma faixa de endereços privados que oferece 256 endereços IP, dos quais 254 podem ser atribuidos à dispositivos. 
+O primeiro endereço **192.168.1.0** identifica a rede e o último, **192.168.1.255** é o broadcast.
+- A rede criada no projeto é composta apenas cinco computadores, sobrando uma margem para novos dispositivos sem alterar a faixa de endereços.

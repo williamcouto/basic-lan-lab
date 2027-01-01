@@ -24,7 +24,6 @@ Para conectar os computadores entre si, foi adotada a topologia em estrela, na q
 ### Funcionamento
 O switch identifica os dispositivos por meio do endereço MAC e registra em qual porta cada um está conectado. Dessa forma, encaminha o quadro (*frame*) apenas à porta do destinataário. Em casos de destinos desconhecidos, o equipamento envia o quadro a todas as portas, exceto à porta de origem.
 
-
 ### Vantagens da topologia em estrela
 - **Desempenho**: cada computador na rede tem um enlace dedicado com o switch, o que reduz a disputa pelo meio de transmissão e suporta a comunicação simultânea. Isso acontece porque o tráfego é direcionado apenas para a porta de destino apropriada.
 - **Centralização**: o switch concentra todas as conexões, permitindo administrar e monitorar a rede em um único ponto.
@@ -41,8 +40,17 @@ O switch identifica os dispositivos por meio do endereço MAC e registra em qual
 A rede utilizada foi **192.168.1.0/24**, uma faixa de endereços privados que oferece 256 endereços IP, dos quais 254 podem ser atribuidos à dispositivos.
 O primeiro endereço **192.168.1.0** identifica a rede e o último, **192.168.1.255** é o broadcast.
 
-## Máscara de sub-rede
+### Máscara de sub-rede
 A notação /24 é equivalente à máscara de sub-rede **255.255.255.0** que destina 24 bits que identificam a rede e os 8 bits restantes para  identificar os dispositivos.
 A máscara é simples de configurar porque os três octectos (grupo separado por ponto) são iguais em todos os dispositivos. Além disso, os 254 endereços permitem adicionar novos dispositivos na rede sem precisar trocar a faixa de endereços IP e reconfigurar os computadores.
 
-
+### Tabela de endereçamento IPv4
+Os endereços da rede foram configurados manualmente, ou seja, são estaticos. Não há gateway, pois a rede é local e não tem roteador.
+| Dispositivo | Porta do switch | Endereço IPv4 | Máscara de sub-rede |
+|:------------|----------|---------------|---------------------|
+| PC0  | FastEthernet0/1	| 192.168.1.10 | 255.255.255.0   |
+| PC1  |  FastEthernet0/2  | 192.168.1.11 | 255.255.255.0   |
+| PC2  | FastEthernet0/3   | 192.168.1.12 | 255.255.255.0   |
+| PC3  | FastEthernet0/4   | 192.168.1.13 | 255.255.255.0   | 
+| PC4  | FastEthernet0/5   | 192.168.1.14 | 255.255.255.0   |
+---

@@ -38,6 +38,11 @@ O switch identifica os dispositivos por meio do endereço MAC e registra em qual
 - **Gargalos**: como o tráfego da rede passa pelo switch, caso a largura da banda do switch for insuficiente para o volume de dados da rede, pode ocorrer uma queda de desempenho em picos.
 ---
 ## Endereçamento IPv4
-A rede utilizada foi a **192.168.1.0/24**, uma faixa de endereços privados que oferece 256 endereços IP, dos quais 254 podem ser atribuidos à dispositivos. 
+A rede utilizada foi **192.168.1.0/24**, uma faixa de endereços privados que oferece 256 endereços IP, dos quais 254 podem ser atribuidos à dispositivos.
 O primeiro endereço **192.168.1.0** identifica a rede e o último, **192.168.1.255** é o broadcast.
-- A rede criada no projeto é composta apenas cinco computadores, sobrando uma margem para novos dispositivos sem alterar a faixa de endereços.
+
+## Máscara de sub-rede
+A notação /24 é equivalente à máscara de sub-rede **255.255.255.0** que destina 24 bits que identificam a rede e os 8 bits restantes para  identificar os dispositivos.
+A máscara é simples de configurar porque os três octectos (grupo separado por ponto) são iguais em todos os dispositivos. Além disso, os 254 endereços permitem adicionar novos dispositivos na rede sem precisar trocar a faixa de endereços IP e reconfigurar os computadores.
+
+
